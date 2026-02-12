@@ -1,6 +1,6 @@
-# 📚 CadastroPOO - Programação Back-end com Java
+CadastroPOO - Programação Back-end com Java
 
-## 📌 Sobre o Projeto
+Sobre o Projeto
 
 Este projeto foi desenvolvido como Trabalho Prático da disciplina **DGT2821 - Programação Back-end com Java**.
 
@@ -8,7 +8,7 @@ O sistema consiste em um cadastro de clientes (Pessoa Física e Pessoa Jurídica
 
 ---
 
-## 🎯 Objetivos do Projeto
+Objetivos do Projeto
 
 - Aplicar herança e polimorfismo na definição de entidades
 - Utilizar persistência de objetos em arquivos binários
@@ -18,7 +18,7 @@ O sistema consiste em um cadastro de clientes (Pessoa Física e Pessoa Jurídica
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+Tecnologias Utilizadas
 
 - Java
 - JDK
@@ -27,7 +27,7 @@ O sistema consiste em um cadastro de clientes (Pessoa Física e Pessoa Jurídica
 
 ---
 
-## 🏗️ Estrutura do Projeto
+Estrutura do Projeto
 
 CadastroPOO
 ├── src
@@ -44,30 +44,30 @@ CadastroPOO
 
 ---
 
-## 🧠 Conceitos Aplicados
+Conceitos Aplicados
 
-### ✔ Herança
+Herança
 A classe `Pessoa` é a superclasse, sendo estendida por:
 - `PessoaFisica`
 - `PessoaJuridica`
 
-### ✔ Polimorfismo
+Polimorfismo
 O método `exibir()` é sobrescrito nas classes filhas.
 
-### ✔ Persistência
+Persistência
 Utilização da interface `Serializable` para gravação e recuperação de objetos em arquivos binários.
 
-### ✔ Tratamento de Exceções
+Tratamento de Exceções
 Uso de `try/catch` nas operações de salvar e recuperar dados.
 
-### ✔ Organização em Repositórios
+Organização em Repositórios
 Separação da lógica de armazenamento em classes específicas:
 - `PessoaFisicaRepo`
 - `PessoaJuridicaRepo`
 
 ---
 
-## 💻 Funcionalidades do Sistema
+Funcionalidades do Sistema
 
 O sistema permite:
 
@@ -82,7 +82,7 @@ O sistema permite:
 
 ---
 
-## 📂 Persistência de Dados
+Persistência de Dados
 
 Os dados são armazenados nos arquivos:
 
@@ -92,7 +92,7 @@ Os dados são armazenados nos arquivos:
 
 ---
 
-## ▶ Como Executar
+Como Executar
 
 1. Abrir o projeto no NetBeans
 2. Executar a classe principal `CadastroPOO`
@@ -100,7 +100,7 @@ Os dados são armazenados nos arquivos:
 
 ---
 
-## 📖 Aprendizados
+Aprendizados
 
 Este projeto reforçou na prática:
 
@@ -111,7 +111,7 @@ Este projeto reforçou na prática:
 
 ---
 
-## 👩‍💻 Autora
+Autora
 
 Gleice Lordeiro  
 Disciplina: DGT2821 - Programação Back-end com Java  
